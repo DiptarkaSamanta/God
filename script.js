@@ -4,7 +4,7 @@ const images = [
   "pictures/img3.jpg",
   "pictures/img4.jpg",
   "pictures/img5.jpg",
-  "pictures/img6.jpg",
+  "pictures/img6.png",
   "pictures/img7.jpg",
   "pictures/img8.jpg"
 ];
